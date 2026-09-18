@@ -4,7 +4,7 @@ const certifications = [
     title: "Network Defense",
     description:
       "Certification reseau Cisco portant sur les fondamentaux d'administration, de connectivite IP, de commutation, de routage et de securite de base.",
-    date: "Obtention : a renseigner",
+    date: "31 octobre 2025",
     image: "NetworkDefense.png",
     link: "certification-viewer.html?file=NetworkDefense.pdf&image=NetworkDefense-preview.png&title=Network%20Defense"
   },
@@ -12,7 +12,7 @@ const certifications = [
     title: "Junior Cybersecurity Analyst Career Path",
     description:
       "Badge d'introduction aux principes de cybersécurité, aux menaces numeriques, aux bonnes pratiques de defense et aux metiers associes.",
-    date: "Obtention : a renseigner",
+    date: "01 mars 2026",
     image: "Junior Cybersecurity Analyst.png",
     link: "certification-viewer.html?file=JuniorCybersecurityAnalyst.pdf&image=JuniorCybersecurityAnalyst-preview.png&title=Junior%20Cybersecurity%20Analyst%20Career%20Path"
   },
@@ -20,7 +20,7 @@ const certifications = [
     title: "Ethical Hacker",
     description:
       "Certification orientee cybersécurité offensive, identification des vulnerabilites, analyse des menaces et bonnes pratiques de securisation des systemes.",
-    date: "Obtention : a renseigner",
+    date: "29 avril 2026",
     image: "ethical-hacker.png",
     link: "certification-viewer.html?file=EthicalHacker.pdf&image=EthicalHacker-preview.png&title=Ethical%20Hacker"
   }
